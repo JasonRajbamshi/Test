@@ -1,0 +1,16 @@
+.text {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 56;
+    font-weight: 700;
+    color:red;
+    text-align: center;
+    font-style: italic;
+    line-height: 20;
+  }
+
+  .bio {
+    font-family: "Bitcount", system-ui;
+    font-size:50;
+    text-align: center;
+    color:green;
+    }
